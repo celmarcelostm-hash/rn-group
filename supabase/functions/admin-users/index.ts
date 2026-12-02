@@ -1,7 +1,7 @@
 // Cadastro feito pelo administrador do grupo:
 //  - criar: cria o usuário com senha temporária e já coloca no grupo
 //  - meu-usuario: conta antiga (sem usuário) escolhe o próprio usuário uma única vez
-//  - senha: define uma nova senha temporária, ex.: 12345678 (a pessoa troca no próximo acesso)
+//  - senha: define uma nova senha temporária, ex.: 12345@ (a pessoa troca no próximo acesso)
 // O login usa "<usuario>@usuarios.rngroup.app" por baixo; a pessoa só digita o usuário.
 import { createClient } from "npm:@supabase/supabase-js@2.109.0";
 import { adminClient } from "../_shared/channels.ts";

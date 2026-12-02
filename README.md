@@ -75,7 +75,7 @@ banco, segurança, chaves do push, agendador de alertas (a cada minuto) e funç�
 ### Usuários e acesso
 
 - Não existe cadastro aberto. O administrador cria cada pessoa em **Perfil → Grupos e acessos → Adicionar pessoa**,
-  com um **usuário** fixo e a **senha temporária** (padrão `12345678`), e já escolhe o que ela pode fazer.
+  com um **usuário** fixo e a **senha temporária** (padrão `12345@`), e já escolhe o que ela pode fazer.
 - No primeiro acesso, a pessoa completa **nome completo, e-mail, CPF** e cria a própria senha
   (mínimo de 6 caracteres, com letra maiúscula e minúscula, digitada duas vezes).
 - Depois disso, o login pede só **usuário e senha**.

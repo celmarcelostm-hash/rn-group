@@ -24,6 +24,7 @@ test('login por usuário ou e-mail', () => {
 });
 test('senha forte', () => {
   assert.equal(senhaForte('12345678'), false);
+  assert.equal(senhaForte('12345@'), false);
   assert.equal(senhaForte('abcdef'), false);
   assert.equal(senhaForte('Abc12'), false);
   assert.equal(senhaForte('Abcdef'), true);

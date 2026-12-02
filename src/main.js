@@ -428,7 +428,7 @@ async function groupClick(t) {
   }
   return true;
 }
-const TEMP_PASS = '12345678';
+const TEMP_PASS = '12345@';
 function credSheet(title, user, pass, novo) {
   const txt = `Seu acesso ao RN Group\nEndereço: ${location.origin}\nUsuário: ${user}\nSenha temporária: ${pass}\n\nNo primeiro acesso você completa seu cadastro e cria sua senha.`;
   sheet(title, `
